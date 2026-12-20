@@ -1,0 +1,22 @@
+DATASET ATTRIBUTION AND LICENSING INFORMATION
+
+Original dataset: Wind and solar power generation dataset
+Original author: Yue Liu
+Publication date: 10 October 2024
+Publisher: Mendeley Data
+Version: 1
+DOI: 10.17632/gxc6j5btrx.1
+Original dataset URL: https://data.mendeley.com/datasets/gxc6j5btrx/1
+
+Original license: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License URL: https://creativecommons.org/licenses/by/4.0/
+
+MODIFICATION STATEMENT
+
+The dataset distributed in this repository is a modified version of the original dataset published by Yue Liu (2024). The authors of the present research modified the original dataset for use in their study. The original material remains subject to the CC BY 4.0 license. This notice does not impose additional restrictions on the rights granted under that license.
+
+No endorsement of the modified dataset or the associated research by the original author or Mendeley Data is implied.
+
+ORIGINAL DATASET CITATION
+
+Liu, Yue (2024), "Wind and solar power generation dataset", Mendeley Data, V1, doi: 10.17632/gxc6j5btrx.1.
